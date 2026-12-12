@@ -19,3 +19,7 @@ chosung('대한민국 만세!');                     // 'ㄷㅎㅁㄱ ㅁㅅ!'
 - 보이는 글자 단위 계산은 `Intl.Segmenter`를 쓰고, 없으면 코드 포인트 단위로 셉니다.
 
 MIT License
+
+## 응원하기
+
+도움이 됐다면 [투네이션](https://toon.at/donate/watercoconut)으로 응원해 주세요. 후원은 선택이며 모든 기능은 계속 무료입니다.
