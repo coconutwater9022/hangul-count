@@ -1,0 +1,37 @@
+{
+  "name": "hangul-count",
+  "version": "0.1.0",
+  "description": "Korean-aware text counting: graphemes with/without spaces, EUC-KR(2)/UTF-8(3) bytes, CRLF newline mode, NFD jamo detection/fix, chosung extraction. 한글 글자수·바이트·자소분리·초성.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "hangul",
+    "korean",
+    "character-count",
+    "byte-count",
+    "euc-kr",
+    "nfc",
+    "nfd",
+    "chosung",
+    "글자수"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coconutwater9022/hangul-count.git"
+  },
+  "homepage": "https://github.com/coconutwater9022/hangul-count#readme",
+  "bugs": {
+    "url": "https://github.com/coconutwater9022/hangul-count/issues"
+  }
+}
